@@ -7,6 +7,11 @@
 /components/agent#q:quiz-1	q	2026-12-01T16:23:30.889Z		
 /components/agent#q:quiz-2	q	2026-12-01T16:23:42.577Z		
 /components/agent#q:quiz-3	q	2026-12-01T16:23:48.526Z		
+/components/code#q:quiz-1	q	2026-12-01T16:59:18.360Z		
+/components/code#q:quiz-2	q	2026-12-01T16:59:20.943Z		
+/components/code#q:quiz-3	q	2026-12-01T16:59:24.676Z		
+/components/code#q:quiz-4	q	2026-12-01T16:59:24.909Z		
+/components/code#q:quiz-5	q	2026-12-01T16:59:24.959Z		
 /components/run#q:quiz-1	q	2026-12-01T14:21:44.620Z		
 /tutorial101#q:quiz-1	q	2026-12-01T14:17:20.652Z		
 /tutorial101#q:quiz-2	q	2026-12-01T14:17:20.769Z		
@@ -18,4 +23,4 @@ gh:michelzam/lightcodepedia/docs/_410/databases/module_01/03_rdbms_concepts	2/2	
 gh:michelzam/lightcodepedia/docs/_410/databases/module_02/01_hunt	2/2	0/0	2026-09-13T19:48:42.737Z	GeorgesZam/lightcodepedia	0/0
 gh:michelzam/lightcodepedia/docs/_410/databases/module_02/02_concepts	2/2	0/0	2026-09-13T19:49:03.788Z	GeorgesZam/lightcodepedia	0/0
 gh:michelzam/lightcodepedia/docs/_410/databases/module_03/00_setup	1/1	0/0	2026-09-13T19:49:30.493Z	GeorgesZam/lightcodepedia	0/0
-crc e65fac8b
+crc 608c01ac
