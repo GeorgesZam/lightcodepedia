@@ -1,10 +1,14 @@
 # lc-progress v2
-/components	1/1	0/0	2026-07-18T15:50:19.251Z	GeorgesZam/lightcodepedia
-/components/agent	1/1	0/0	2026-07-18T15:51:29.909Z	GeorgesZam/lightcodepedia
-gh:michelzam/lightcodepedia/docs/_410/databases/module_01/01_welcome	1/1	0/0	2026-09-13T19:47:46.219Z	GeorgesZam/lightcodepedia
-gh:michelzam/lightcodepedia/docs/_410/databases/module_01/02_data_quest	1/1	0/0	2026-09-13T19:48:09.123Z	GeorgesZam/lightcodepedia
-gh:michelzam/lightcodepedia/docs/_410/databases/module_01/03_rdbms_concepts	2/2	0/0	2026-09-13T19:48:24.270Z	GeorgesZam/lightcodepedia
-gh:michelzam/lightcodepedia/docs/_410/databases/module_02/01_hunt	2/2	0/0	2026-09-13T19:48:42.737Z	GeorgesZam/lightcodepedia
-gh:michelzam/lightcodepedia/docs/_410/databases/module_02/02_concepts	2/2	0/0	2026-09-13T19:49:03.788Z	GeorgesZam/lightcodepedia
-gh:michelzam/lightcodepedia/docs/_410/databases/module_03/00_setup	1/1	0/0	2026-09-13T19:49:30.493Z	GeorgesZam/lightcodepedia
-crc 7d14be4f
+/components	1/1	0/0	2026-07-18T15:50:19.251Z	GeorgesZam/lightcodepedia	0/0
+/components/agent	1/1	0/0	2026-07-18T15:51:29.909Z	GeorgesZam/lightcodepedia	0/0
+/tutorial101#q:quiz-1	q	2026-12-01T14:17:20.652Z		
+/tutorial101#q:quiz-2	q	2026-12-01T14:17:20.769Z		
+/tutorial101#q:quiz-3	q	2026-12-01T14:17:21.552Z		
+/tutorial101#q:tuto_quiz	q	2026-12-01T14:17:21.452Z		
+gh:michelzam/lightcodepedia/docs/_410/databases/module_01/01_welcome	1/1	0/0	2026-09-13T19:47:46.219Z	GeorgesZam/lightcodepedia	0/0
+gh:michelzam/lightcodepedia/docs/_410/databases/module_01/02_data_quest	1/1	0/0	2026-09-13T19:48:09.123Z	GeorgesZam/lightcodepedia	0/0
+gh:michelzam/lightcodepedia/docs/_410/databases/module_01/03_rdbms_concepts	2/2	0/0	2026-09-13T19:48:24.270Z	GeorgesZam/lightcodepedia	0/0
+gh:michelzam/lightcodepedia/docs/_410/databases/module_02/01_hunt	2/2	0/0	2026-09-13T19:48:42.737Z	GeorgesZam/lightcodepedia	0/0
+gh:michelzam/lightcodepedia/docs/_410/databases/module_02/02_concepts	2/2	0/0	2026-09-13T19:49:03.788Z	GeorgesZam/lightcodepedia	0/0
+gh:michelzam/lightcodepedia/docs/_410/databases/module_03/00_setup	1/1	0/0	2026-09-13T19:49:30.493Z	GeorgesZam/lightcodepedia	0/0
+crc 373e4f96
